@@ -1,0 +1,17 @@
+# Core Dependencies
+python-binance>=1.0.19
+python-dotenv>=1.0.0
+pandas>=2.1.0
+numpy>=1.26.0
+requests>=2.31.0
+colorama>=0.4.6
+
+# Testing Dependencies
+pytest>=7.4.0
+pytest-cov>=4.1.0
+hypothesis>=6.92.0
+
+# Development Dependencies
+black>=23.0.0
+flake8>=6.1.0
+mypy>=1.7.0
